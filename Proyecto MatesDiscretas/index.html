@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Logica</title>
+    <!--  mi fuente  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&display=swap" rel="stylesheet">
+    <!--  llamo a mi css  -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <nav class="nav-main">
+            <img src="img/band.png" alt="Calculadora Logo" class="nav-brand">
+            <ul class="nav-menu">
+                <li>
+                    <a href="#">Calculadora Logica</a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="content-wrapper">
+            <!-- Punto 1: Entrada de la ecuación lógica -->
+            <div class="calculator-container">
+                <div class="input-section">
+                    <h2>Calculadora Lógica</h2>
+                    <div class="equation-input">
+                        <label for="equation">Ecuación Lógica:</label>
+                        <input type="text" id="equation" placeholder="Ejemplo: p ∧ q ∨ ¬r → s">
+                    </div>
+                    
+                    <!-- Punto 2: Valores de P y Q -->
+                    <div class="variables-input">
+                        <div class="variable">
+                            <label for="p-value">Valor de P:</label>
+                            <select id="p-value">
+                                <option value="true">Verdadero</option>
+                                <option value="false">Falso</option>
+                            </select>
+                        </div>
+                        <div class="variable">
+                            <label for="q-value">Valor de Q:</label>
+                            <select id="q-value">
+                                <option value="true">Verdadero</option>
+                                <option value="false">Falso</option>
+                            </select>
+                        </div>
+                        <div class="variable">
+                            <label for="r-value">Valor de R:</label>
+                            <select id="r-value">
+                                <option value="true">Verdadero</option>
+                                <option value="false">Falso</option>
+                            </select>
+                        </div>
+                        <div class="variable">
+                            <label for="s-value">Valor de S:</label>
+                            <select id="s-value">
+                                <option value="true">Verdadero</option>
+                                <option value="false">Falso</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button id="calculate">Calcular</button>
+                </div>
+
+                <!-- Punto 3: Resultado -->
+                <div class="result-section">
+                    <h3>Resultado:</h3>
+                    <div id="result"></div>
+                </div>
+
+                <!-- Punto 4: Tabla de Verdad -->
+                <div class="truth-table-section">
+                    <h3>Tabla de Verdad:</h3>
+                    <div id="truth-table"></div>
+                </div>
+            </div>
+
+            <aside class="operators-info">
+                <h3>Operadores disponibles:</h3>
+                <ul>
+                    <li>Conjunción (Y): ∧</li>
+                    <li>Disyunción (O): ∨</li>
+                    <li>Negación (NO): ¬</li>
+                    <li>Condicional (SI-ENTONCES): →</li>
+                    <li>Bicondicional (SI Y SOLO SI): ↔</li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
